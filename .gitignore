@@ -66,6 +66,9 @@ yarn-error.log
 # testing
 /coverage
 
+# Local API credentials (copy src/config/env.example.ts to env.ts)
+/src/config/env.ts
+
 # Yarn
 .yarn/*
 !.yarn/patches

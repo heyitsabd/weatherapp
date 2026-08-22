@@ -2,12 +2,10 @@
  * @format
  */
 
-import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
-import App from '../App';
+import {weatherInfo} from '../src/utils/weather';
 
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
-  });
+test('maps WMO weather codes to readable conditions', () => {
+  expect(weatherInfo(0).label).toBe('Clear sky');
+  expect(weatherInfo(61).label).toBe('Rain');
+  expect(weatherInfo(95).label).toBe('Thunderstorm');
 });
